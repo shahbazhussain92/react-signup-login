@@ -1,0 +1,90 @@
+/* LoginSignup.css */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  background-color: #f9f9f9;
+  width: 100%;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Added shadow for a better look */
+}
+
+.header {
+  text-align: center;
+}
+
+.text {
+  font-size: 36px;
+  font-weight: bold;
+  color: #3c009d;
+}
+
+.underline {
+  width: 60px;
+  height: 6px;
+  background-color: #3c009d;
+  margin: 10px auto;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 30px;
+  width: 100%;  /* Ensures inputs take the full width of the container */
+  max-width: 400px;  /* Limits the form width */
+}
+
+.input {
+  display: flex;
+  align-items: center;
+  background-color: #eaeaea;
+  border-radius: 8px;
+  height: 50px;
+  padding: 0 15px; /* Added some padding to avoid too tight icons and inputs */
+}
+
+.input img {
+  width: 25px; /* Icon size */
+  margin-right: 15px; /* Space between icon and input */
+}
+
+.input input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  background-color: transparent; /* Transparent background for input */
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #3c009d;
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2b0074;
+}
+
+.switch-form {
+  text-align: center;
+  margin-top: 15px;
+  cursor: pointer;
+  color: #3c009d;
+  font-size: 16px;
+}
+
+.switch-form:hover {
+  text-decoration: underline;
+}
